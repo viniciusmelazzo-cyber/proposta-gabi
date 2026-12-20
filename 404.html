@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Melazzo Consultoria · proposta para a Gabi Equipamentos</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Proposta da Melazzo Consultoria Empresarial Ltda (CNPJ 57.460.598/0001-19) para a Gabi Equipamentos. Demonstração interativa.">
+<meta name="theme-color" content="#112B4A">
+<meta name="format-detection" content="telephone=no">
+<meta name="author" content="Melazzo Consultoria Empresarial Ltda">
+<meta property="og:title" content="Melazzo Consultoria · proposta para a Gabi Equipamentos">
+<meta property="og:description" content="Serviço e sistema para a fábrica. Proposta e demonstração da Melazzo Consultoria.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A192F'/%3E%3Cpath transform='translate(13 15) scale(.0616)' fill='%23C8A25C' fill-rule='evenodd' d='M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#131110;--pn:#1c1917;--pn2:#231f1c;--ln:#35302b;--tx:#f4eee6;--mu:#b9ada0;--br:#f0a43c;--br2:#ffc670;--aco:#c9ced3;--ok:#86c7a1;--al:#e5765a;--nv:#112B4A;--au:#C8A25C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:44px}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(38px,6.4vw,78px);font-weight:800}
+h2{font-size:clamp(28px,4.2vw,50px);font-weight:700}
+h3{font-size:19px;font-weight:600}
+p{margin:0;max-width:66ch}
+.mu{color:var(--mu)}
+.kick{font:600 12px/1 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--br2)}
+a{color:var(--br2)}
+button{font:inherit;color:inherit;cursor:pointer}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,var(--nv),#1a1512 62%);border-bottom:1px solid var(--ln);display:flex;align-items:center;gap:14px;padding:10px 18px}
+.mz{font:700 15px Archivo,sans-serif;letter-spacing:.04em;color:#fff;white-space:nowrap}
+.mz small{font:500 11px Inter,sans-serif;color:var(--au);letter-spacing:.12em;text-transform:uppercase;margin-left:6px}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{font:500 13px Inter,sans-serif;color:var(--mu);text-decoration:none;padding:7px 10px;border-radius:8px;white-space:nowrap}
+.top nav a:hover,.top nav a.on{color:#fff;background:rgba(238,143,44,.16)}
+
+section{position:relative;overflow:hidden;scroll-margin-top:56px;padding:76px max(20px,calc((100vw - 1120px)/2)) 60px;display:flex;flex-direction:column;gap:22px;border-top:1px solid var(--ln)}
+section>*{position:relative;z-index:1}
+section[data-n]::before{content:attr(data-n);position:absolute;z-index:0;right:max(6px,calc((100vw - 1120px)/2 - 20px));top:30px;font:800 clamp(110px,17vw,230px)/.8 Archivo,sans-serif;color:transparent;-webkit-text-stroke:1px rgba(238,143,44,.2);pointer-events:none}
+.aco{background:linear-gradient(180deg,#e9ecee,#d5dade);color:#1a1715}
+.aco .mu{color:#55504a}.aco .kick{color:#a5560c}
+.aco[data-n]::before{-webkit-text-stroke:1px rgba(26,23,21,.16)}
+.aco .card{background:#fff;border-color:#c3c8cc;color:#1a1715}
+
+/* abertura */
+#inicio{min-height:92vh;justify-content:center;border-top:0;background:
+ radial-gradient(900px 520px at 78% 108%,rgba(238,143,44,.42),transparent 62%),
+ radial-gradient(520px 300px at 70% 100%,rgba(255,196,120,.35),transparent 70%),
+ linear-gradient(180deg,var(--nv) 0,#17130f 34%,var(--bg) 100%)}
+.selo{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font:600 14px Archivo,sans-serif;letter-spacing:.06em}
+.selo .x{color:var(--au)}
+.selo b{color:var(--br2)}
+.lg{width:74px;height:74px;color:#F4B04A;flex:0 0 auto}
+.quem{display:flex;align-items:center;gap:12px}
+.quem img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid rgba(244,176,74,.7)}
+.tri3{display:grid;grid-template-columns:150px 1fr 1fr;border:1px solid var(--ln);border-radius:14px;overflow:hidden}
+.tri3>div{padding:12px 16px;border-top:1px solid var(--ln);background:var(--pn)}
+.tri3>div:nth-child(-n+3){border-top:0;font:600 12px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.tri3>div:nth-child(3n){background:var(--pn2);border-left:1px solid var(--ln)}
+.tri3>div:nth-child(3n+1){font:600 15px Archivo,sans-serif;color:var(--br2)}
+.fita{height:3px;width:min(340px,70%);background:linear-gradient(90deg,var(--au),var(--br));border-radius:2px}
+.lead{font-size:clamp(17px,2vw,20px);color:#e6ddd1}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn{display:inline-block;background:var(--br);color:#1a1208;font:600 15px Archivo,sans-serif;padding:13px 22px;border-radius:10px;border:0;text-decoration:none}
+.btn.g{background:transparent;color:var(--tx);border:1px solid var(--ln)}
+.nota{font-size:13px;color:var(--mu)}
+
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.big{font:800 clamp(30px,4vw,44px)/1 Archivo,sans-serif;color:var(--br2);font-variant-numeric:tabular-nums}
+.aco .big{color:#b25c0a}
+.seg{font:600 14px Archivo,sans-serif;color:var(--br2);text-decoration:none;margin-top:8px}
+
+/* entrega x ganho */
+.eg{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--ln);border-radius:14px;overflow:hidden}
+.eg>div{padding:14px 18px;border-top:1px solid var(--ln)}
+.eg>div:nth-child(-n+2){border-top:0;font:600 12px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.eg>div:nth-child(odd){background:var(--pn)}
+.eg>div:nth-child(even){background:var(--pn2);border-left:1px solid var(--ln)}
+.eg b{color:var(--br2);font-variant-numeric:tabular-nums}
+
+/* controles */
+.ctl{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.ctl label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mu)}
+.ctl label b{color:var(--tx);font:700 20px Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.aco .ctl label{color:#55504a}.aco .ctl label b{color:#1a1715}
+input[type=range]{width:100%;accent-color:var(--br);height:28px}
+.bar{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--br),var(--br2));transition:width .35s}
+.bar span:last-child{font-variant-numeric:tabular-nums;color:var(--mu)}
+.tot{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tot .card{gap:2px}
+.tot small{color:var(--mu);font-size:13px}
+.pill{display:inline-block;font:600 12px Archivo,sans-serif;padding:4px 10px;border-radius:99px;border:1px solid var(--ln);color:var(--mu)}
+.pill.ok{color:var(--ok);border-color:rgba(134,199,161,.5)}
+.pill.al{color:var(--al);border-color:rgba(229,118,90,.5)}
+.pill.br{color:var(--br2);border-color:rgba(238,143,44,.5)}
+
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;counter-reset:p}
+.passos .card::before{counter-increment:p;content:counter(p);font:800 30px/1 Archivo,sans-serif;color:var(--br)}
+
+/* abas */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.tabs button{background:var(--pn);border:1px solid var(--ln);border-radius:10px;padding:9px 14px;font:600 14px Archivo,sans-serif;color:var(--mu);white-space:nowrap}
+.tabs button.on{background:var(--br);color:#1a1208;border-color:var(--br)}
+.aco .tabs button{background:#fff;border-color:#c3c8cc;color:#55504a}
+.aco .tabs button.on{background:#1a1715;color:#fff;border-color:#1a1715}
+.painel{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+.painel ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.mini{font:600 11px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+
+/* linha do pedido */
+.linha{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.linha button{flex:0 0 auto;background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:10px 14px;text-align:left;min-width:132px}
+.linha button small{display:block;color:var(--mu);font-size:12px}
+.linha button b{font:600 15px Archivo,sans-serif}
+.linha button.on{border-color:var(--br);box-shadow:inset 0 -3px 0 var(--br)}
+.linha button.feito b{color:var(--br2)}
+
+.pil{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:var(--pn);border:1px solid var(--ln);border-radius:12px;padding:12px 14px}
+.pil div{display:flex;gap:6px;flex-wrap:wrap}
+.pil button{background:transparent;border:1px solid var(--ln);border-radius:99px;padding:6px 12px;font-size:13px;color:var(--mu)}
+.pil button.on{background:var(--br);border-color:var(--br);color:#1a1208;font-weight:600}
+.linhas{display:grid;grid-template-columns:1fr auto;gap:6px 14px;font-size:15px}
+.linhas span:nth-child(even){font-variant-numeric:tabular-nums;text-align:right}
+.ondas{display:flex;flex-direction:column;gap:10px}
+.onda{display:grid;grid-template-columns:86px 1fr 1fr 1fr;gap:14px;background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:16px}
+.onda .n{font:800 26px/1 Archivo,sans-serif;color:var(--br)}
+.onda .n small{display:block;font:500 12px Inter,sans-serif;color:var(--mu);margin-top:6px}
+
+.rod{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--nv);border-top:1px solid rgba(200,162,92,.4);color:#dfe6ee;font-size:12px;padding:10px 18px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.rod b{color:var(--au);font-family:Archivo,sans-serif}
+#fim{background:linear-gradient(180deg,var(--bg),var(--nv))}
+
+@media(max-width:760px){
+ section{padding-top:60px}
+ section[data-n]::before{font-size:86px;top:14px;right:8px}
+ .eg{grid-template-columns:1fr}.eg>div:nth-child(even){border-left:0}
+ .eg>div:nth-child(2){display:none}
+ .eg>div:nth-child(even)::before{content:'Ganho · ';color:var(--mu);font-size:12px}
+ .painel{grid-template-columns:1fr}
+ .tri3{grid-template-columns:1fr}.tri3>div:nth-child(-n+3){display:none}.tri3>div:nth-child(3n){border-left:0}.tri3>div:nth-child(3n+2)::before{content:"No Simples · ";color:var(--mu);font-size:12px}.tri3>div:nth-child(3n)::before{content:"Fora do Simples · ";color:var(--mu);font-size:12px}
+ .pil{grid-template-columns:1fr}
+ .onda{grid-template-columns:1fr}
+ .bar{grid-template-columns:1fr auto}.bar i{grid-column:1/-1;order:3}
+ .mz small{display:none}
+ .rod{font-size:11px;padding:8px 10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+
+.mm{color:var(--au);width:46px;height:42px;flex:0 0 auto}
+.mz{display:flex;align-items:center;gap:8px}.mz .mm{width:20px;height:18px}
+.marca{display:inline-flex;align-items:center;gap:12px}
+.selo .lg{width:56px;height:56px}
+.prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:30;background:linear-gradient(90deg,var(--au),var(--br));transition:width .12s linear}
+.card{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:rgba(240,164,60,.55);box-shadow:0 14px 30px -18px rgba(240,164,60,.55)}
+ .btn{transition:transform .18s ease,box-shadow .18s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(240,164,60,.8)}
+ .seg{transition:letter-spacing .2s ease}.seg:hover{letter-spacing:.02em}}
+.tabs button,.linha button,.pil button{transition:background .2s,color .2s,border-color .2s,box-shadow .2s}
+#inicio::after{content:'';position:absolute;z-index:0;left:var(--mx,72%);top:var(--my,96%);width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;background:radial-gradient(circle,rgba(255,190,110,.20),transparent 62%);pointer-events:none;transition:left .5s ease-out,top .5s ease-out;animation:brasa 5s ease-in-out infinite}
+@keyframes brasa{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes sobe{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes risca{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+@keyframes estica{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes surge{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#inicio>*{animation:sobe .8s cubic-bezier(.2,.7,.2,1) both}
+#inicio>*:nth-child(2){animation:estica .9s .25s cubic-bezier(.2,.7,.2,1) both;transform-origin:left}
+#inicio>*:nth-child(3){animation-delay:.2s}#inicio>*:nth-child(4){animation-delay:.3s}#inicio>*:nth-child(5){animation-delay:.42s}#inicio>*:nth-child(6){animation-delay:.58s}#inicio>*:nth-child(7){animation-delay:.68s}#inicio>*:nth-child(n+8){animation-delay:.8s}
+.selo .lg path:first-child{stroke-dasharray:520;animation:risca 1.6s .3s ease-out both}
+.fd{animation:surge .35s ease both}
+html.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+html.js .rv.in{opacity:1;transform:none}
+section[data-n]::before{transition:opacity 1.2s ease,transform 1.2s ease}
+html.js section[data-n]:not(.vis)::before{opacity:0;transform:translateY(30px)}
+.oferta{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch}
+.oferta .mais{align-self:center;font:800 34px Archivo,sans-serif;color:var(--br)}
+@media(max-width:760px){.oferta{grid-template-columns:1fr}.oferta .mais{justify-self:center}.selo{gap:8px}.mm{width:36px;height:33px}.selo .lg{width:46px;height:46px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.js .rv{opacity:1;transform:none}html.js section[data-n]:not(.vis)::before{opacity:1;transform:none}}
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word;padding-bottom:calc(44px + env(safe-area-inset-bottom))}
+.rod{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+.top{padding-top:calc(10px + env(safe-area-inset-top))}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+
+<div class="prog" id="prog"></div>
+<header class="top">
+  <div class="mz"><svg class="mm" viewBox="0 0 618 560" role="img" aria-label="Melazzo"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg>Melazzo <small>para Gabi Equipamentos</small></div>
+  <nav id="nav">
+    <a href="#resumo">Resumo</a><a href="#lemos">O que lemos</a><a href="#conta">A conta</a><a href="#simples">Simples</a><a href="#custo">Custo por forno</a><a href="#caixa">Caixa</a><a href="#incentivo">Comissão e rotina</a><a href="#plataforma">Plataforma</a><a href="#pedido">O pedido</a><a href="#venda">Depois da venda</a><a href="#conexoes">Conexões</a><a href="#entra">Como entra</a>
+  </nav>
+</header>
+
+<section id="inicio">
+  <div class="selo"><span class="marca"><svg class="mm" viewBox="0 0 618 560" role="img" aria-label="Melazzo"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg><span>MELAZZO CONSULTORIA</span></span><span class="x">×</span><span class="marca"><svg class="lg" viewBox="0 0 200 200" role="img" aria-label="Gabi Equipamentos"><defs><clipPath id="lgc"><circle cx="100" cy="108" r="71"/></clipPath></defs><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M76 34A78 78 0 1 0 124 34"/><g clip-path="url(#lgc)"><path d="M20 142Q100 106 180 142"/><path d="M38 200a40 40 0 0 1 80 0M58 200a20 20 0 0 1 40 0M18 200a60 60 0 0 1 96-48"/><path d="M118 200a52 52 0 0 1 80-44M138 200a32 32 0 0 1 60-16M160 200a14 14 0 0 1 28-2"/></g></g><g fill="currentColor"><path d="M100 12c10 12 15 21 15 29a15 15 0 0 1-30 0c0-8 5-17 15-29zm0 17c-4 6-6 9-6 12a6 6 0 0 0 12 0c0-3-2-6-6-12z" fill-rule="evenodd"/><path d="M96 90 68 68V50l28 22zM104 90l28-22V50l-28 22zM96 116 68 94V76l28 22zM104 116l28-22V76l-28 22z"/></g></svg><b>GABI EQUIPAMENTOS</b></span></div>
+  <div class="fita"></div>
+  <p class="nota">Uma proposta de Melazzo Consultoria Empresarial Ltda · CNPJ 57.460.598/0001-19</p>
+  <div class="quem"><img src="data:image/jpeg;base64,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" alt="Gabriela" width="54" height="54"><p class="nota">Preparada para <b style="color:var(--tx)">Gabriela</b> · Gabi Equipamentos<br>Nos conhecemos no G4 Traction</p></div>
+  <h1>Você ensina a padaria a medir cada fornada.<br>Falta medir cada forno.</h1>
+  <p class="lead">Gabriela, no seu perfil você diz que o forno mais barato pode sair mais caro e pede ao padeiro para anotar o que perde em cada fornada. Viemos propor a mesma conta para a sua fábrica: saber quanto custa cada forno que sai, quanto ele deixa de margem e qual é o preço certo. Depois, uma plataforma só para a empresa inteira, ligada ao Conta Azul que você já usa.</p>
+  <p class="lead">E o momento ajuda: com a saída do Simples, a fábrica vai ter de organizar compras, estoque e produção de qualquer jeito. Organizando uma vez, do jeito certo, o custo e o preço vêm junto.</p>
+  <p class="nota">Isto não é um PDF. É para clicar. Leva uns dez minutos.</p>
+  <div class="btns"><a class="btn" href="#resumo">Começar</a><a class="btn g" href="#entra">Ver a oferta: serviço + sistema</a></div>
+  <p class="nota">Clientes, pessoas e números das telas são exemplo. Os números reais da fábrica entram na imersão.</p>
+</section>
+
+<section id="resumo">
+  <span class="kick">Em uma tela</span>
+  <h2>O que a Melazzo entrega.<br>O que a Gabi ganha.</h2>
+  <p class="mu">O resumo antes dos detalhes. Os números da direita mudam com as respostas que você der nos próximos capítulos.</p>
+  <div class="eg">
+    <div>A entrega · o que a Melazzo constrói e mantém</div><div>O ganho · o que muda na fábrica</div>
+    <div>Ficha de cada forno e de cada máquina, com tudo o que vai de material</div><div>Custo conhecido de <b id="r-conf">60</b> combinações de forno, não só do modelo mais vendido</div>
+    <div>Preço de compra puxado do Conta Azul</div><div>Quando o inox sobe, o custo e o preço mínimo mudam no mesmo dia</div>
+    <div>Marcação de início e fim de cada etapa, no celular</div><div>Horas reais de corte, solda, montagem, lastro e painel em cada pedido</div>
+    <div>Tela de preço com a margem que você escolher</div><div>Até <b id="r-perda">R$ 270 mil</b> por ano que hoje podem estar saindo sem você ver</div>
+    <div>Orçamento montado pelo vendedor, com margem à vista</div><div>Ninguém dá desconto sem saber quanto sobra</div>
+    <div>Fila da fábrica e prazo de cada pedido</div><div>Data de entrega dada com base no que está na fila</div>
+    <div>Lista de fornos instalados, com peças e garantia</div><div>Peça e manutenção viram venda organizada</div>
+    <div>Previsão de caixa com os pedidos na fila</div><div>Você vê o mês apertado antes de ele chegar</div>
+    <div>Comissão calculada sobre o que sobra</div><div>O vendedor passa a defender a margem junto com você</div>
+    <div>Resultado de cada feira</div><div>Você sabe qual feira pagou o estande</div>
+  </div>
+  <p class="nota">Estimativa feita com números de exemplo, que você ajusta. Nada aqui é promessa de resultado.</p>
+  <a class="seg" href="#lemos">Seguir: o que lemos antes de vir →</a>
+</section>
+
+<section id="lemos" data-n="1">
+  <span class="kick">1 · O que lemos antes de vir</span>
+  <h2>O seu site e as suas publicações, uma por uma.</h2>
+  <p class="mu">Lemos o site inteiro e cerca de quarenta publicações do seu perfil. Quatro coisas chamaram a atenção.</p>
+  <div class="grid g2">
+    <div class="card"><div class="big">5 × 12</div><h3>O seu forno é quase sob medida</h3><p class="mu">De 1 a 5 câmaras, de 1 a 12 assadeiras por câmara, e ainda pode levar o nome da padaria. São dezenas de fornos diferentes, cada um com um custo. Uma tabela de preço única não acompanha isso.</p></div>
+    <div class="card"><div class="big">5 etapas</div><h3>Você já mostrou o caminho</h3><p class="mu">Corte, solda, montagem, lastro e painel. É assim que você apresenta a fábrica no vídeo. É por essas mesmas etapas que o custo precisa ser medido.</p></div>
+    <div class="card"><div class="big">3 feiras</div><h3>Em 2026: Belo Horizonte, São Paulo e Pernambuco</h3><p class="mu">Feira é onde o forno fica ligado e o cliente vê. Também é o maior gasto para vender. Hoje, quanto cada uma trouxe de pedido fica na memória.</p></div>
+    <div class="card"><div class="big">1 promessa</div><h3>"O forno de lastro mais econômico do Brasil"</h3><p class="mu">É a frase da sua página. Ela vende mais quando vira conta na frente do padeiro: quanto ele gasta hoje, quanto passa a gastar e em quantos meses o forno se paga.</p></div>
+  </div>
+  <h3 style="margin-top:10px">E o mercado em volta</h3>
+  <p class="mu">As padarias do país faturaram R$ 164 bilhões em 2025 e são mais de 120 mil, segundo a associação do setor. Cresceram vendendo mais para o mesmo cliente, e não recebendo mais gente. Quem compra forno hoje quer gastar menos luz e padronizar o pão. São três compradores diferentes:</p>
+  <div class="grid g3">
+    <div class="card"><h3>A padaria que está abrindo</h3><p class="mu">Quer gastar pouco e pagar parcelado. Compara pelo preço.</p></div>
+    <div class="card"><h3>A padaria que troca o forno</h3><p class="mu">Quer economia, assistência e confiança. É onde a sua promessa pesa mais.</p></div>
+    <div class="card"><h3>A rede e o supermercado</h3><p class="mu">Quer o mesmo forno em várias lojas, prazo certo e nota correta. Pede mais desconto e mais prazo.</p></div>
+  </div>
+  <p class="mu">Cada um deixa uma margem diferente. Sem o custo por forno, não dá para saber qual dos três paga a conta da fábrica.</p>
+  <a class="seg" href="#conta">Seguir: a conta que ninguém vê →</a>
+</section>
+
+<section id="conta" data-n="2" class="aco">
+  <span class="kick">2 · A conta que ninguém vê</span>
+  <h2>Se o custo está errado em 5%, quanto sai pela porta em um ano?</h2>
+  <p class="mu">Os três números abaixo são chute nosso. Ajuste para os seus. O resultado acompanha você até a última tela.</p>
+  <div class="ctl">
+    <label>Fornos vendidos por mês <b id="o-qtd"></b><input id="i-qtd" type="range" min="1" max="40" value="10"></label>
+    <label>Preço médio de um forno <b id="o-pm"></b><input id="i-pm" type="range" min="10000" max="150000" step="1000" value="45000"></label>
+    <label>Quanto o custo real passa do que você imagina <b id="o-err"></b><input id="i-err" type="range" min="1" max="15" value="5"></label>
+  </div>
+  <div class="tot">
+    <div class="card"><small>Vendas de forno no ano</small><div class="big" id="o-fat"></div></div>
+    <div class="card"><small>Margem que some sem aparecer</small><div class="big" id="o-perda"></div></div>
+    <div class="card"><small>Equivale a entregar de graça</small><div class="big" id="o-gratis"></div></div>
+  </div>
+  <p class="mu">Não estamos dizendo que isso acontece na sua fábrica. Estamos dizendo que hoje não dá para saber, e que a diferença entre saber e não saber é desse tamanho.</p>
+  <a class="seg" href="#simples">Seguir: a saída do Simples →</a>
+</section>
+
+<section id="simples" data-n="3">
+  <span class="kick">3 · A saída do Simples</span>
+  <h2>O que o novo regime pede é o mesmo que dá o custo.</h2>
+  <p class="mu">Fora do Simples, cada imposto passa a ter a sua conta e a fábrica precisa provar o que comprou, o que tem em estoque e o que produziu. Parece só obrigação. É também a matéria-prima do custo por forno. O quadro abaixo é um resumo para conversa; quem define cada ponto é o seu contador.</p>
+  <div class="tri3">
+    <div>Assunto</div><div>No Simples</div><div>Fora do Simples</div>
+    <div>Venda</div><div>Uma guia, um percentual sobre o que faturou</div><div>Cada imposto com a sua conta. Em 2027 entra o imposto novo sobre consumo, no mesmo ano da sua troca</div>
+    <div>Compra</div><div>O imposto da compra é custo</div><div>O imposto da compra vira crédito, se a nota estiver certa e lançada item a item</div>
+    <div>Folha</div><div>A parte da empresa vai dentro da guia</div><div>A parte da empresa é paga sobre a folha. A hora da fábrica fica mais cara</div>
+    <div>Estoque</div><div>Sem registro detalhado</div><div>Estoque contado e informado. O de 31 de dezembro é o ponto de partida</div>
+    <div>Produção</div><div>Ninguém pergunta</div><div>O que foi produzido e com que material passa a importar, para o imposto e para o custo</div>
+    <div>Preço</div><div>Uma tabela para todos</div><div>O cliente que não é do Simples aproveita o imposto da nota. O preço líquido muda por tipo de cliente</div>
+  </div>
+  <h3 style="margin-top:10px">Seis dados, dois usos</h3>
+  <div class="eg">
+    <div>O dado · serve à obrigação</div><div>O mesmo dado · serve à gestão</div>
+    <div>Cadastro de produtos e materiais com o código fiscal certo</div><div>A ficha de cada forno</div>
+    <div>Nota de compra lançada item a item</div><div>O custo de cada material, sempre atualizado</div>
+    <div>Estoque contado e movimentado</div><div>O que falta comprar para os pedidos fechados</div>
+    <div>O que foi produzido e com o quê</div><div>O custo real de cada pedido</div>
+    <div>Folha separada por área</div><div>O custo da hora de cada etapa</div>
+    <div>Contabilidade fechada todo mês</div><div>O resultado do mês, sem esperar o fim do ano</div>
+  </div>
+  <div class="grid g3">
+    <div class="card"><h3>Agora, em dezembro</h3><p class="mu">Contar o estoque antes da virada e revisar o cadastro dos produtos. É a base de tudo o que vem depois.</p></div>
+    <div class="card"><h3>O código fiscal do forno</h3><p class="mu">Existe redução de imposto estadual para algumas máquinas. Se ela vale ou não depende do código usado na nota. Vale revisar produto a produto com o contador.</p></div>
+    <div class="card"><h3>A tabela de preços de 2027</h3><p class="mu">Imposto, folha e crédito das compras mudam ao mesmo tempo. A tabela precisa ser refeita, e é melhor refazer sabendo o custo.</p></div>
+  </div>
+  <p class="nota">Resumo para conversa, não é orientação tributária. A Melazzo trabalha junto com o seu contador; ele decide as regras e a plataforma entrega os dados.</p>
+  <a class="seg" href="#custo">Seguir: o custo real por forno →</a>
+</section>
+
+<section id="custo" data-n="4">
+  <span class="kick">4 · O primeiro produto</span>
+  <h2>Custo real por forno.</h2>
+  <p class="mu">É por aqui que começamos, porque é a dor que você contou. Funciona em quatro passos e usa o que a fábrica já faz.</p>
+  <div class="passos">
+    <div class="card"><h3>A ficha do forno</h3><p class="mu">Para cada tamanho, a lista do que entra: inox, aço, pedra-sabão, resistências, painel, vapor. Feita uma vez, com quem monta.</p></div>
+    <div class="card"><h3>A compra atualiza o custo</h3><p class="mu">O preço de cada material vem da compra lançada no Conta Azul. Subiu o inox, subiu o custo de todos os fornos.</p></div>
+    <div class="card"><h3>A equipe marca a etapa</h3><p class="mu">No celular, um toque para começar e outro para terminar o corte, a solda, a montagem, o lastro e o painel.</p></div>
+    <div class="card"><h3>O preço sai com a sua margem</h3><p class="mu">Custo, imposto e comissão somados. Você escolhe a margem e vê o preço mínimo e o preço de tabela.</p></div>
+  </div>
+
+  <h3 style="margin-top:14px">Experimente. Monte um forno.</h3>
+  <div class="ctl">
+    <label>Câmaras <b id="o-cam"></b><input id="i-cam" type="range" min="1" max="5" value="3"></label>
+    <label>Assadeiras por câmara <b id="o-ass"></b><input id="i-ass" type="range" min="1" max="12" value="4"></label>
+    <label>Preço do quilo do inox <b id="o-inox"></b><input id="i-inox" type="range" min="20" max="60" value="32"></label>
+    <label>Margem que você quer <b id="o-mg"></b><input id="i-mg" type="range" min="5" max="45" value="25"></label>
+    <label>Imposto sobre a venda <b id="o-imp"></b><input id="i-imp" type="range" min="4" max="25" step="0.5" value="8"></label>
+    <label>Encargos a mais sobre a mão de obra <b id="o-enc"></b><input id="i-enc" type="range" min="0" max="40" value="0"></label>
+    <label>Preço que você cobraria hoje <b id="o-hoje"></b><input id="i-hoje" type="range" min="8000" max="200000" step="500" value="33000"></label>
+  </div>
+  <div class="grid g2">
+    <div class="card" id="barras"></div>
+    <div class="card">
+      <div class="tot">
+        <div><small class="mu">Custo do forno</small><div class="big" id="o-custo"></div></div>
+        <div><small class="mu">Preço mínimo, sem margem</small><div class="big" id="o-min"></div></div>
+        <div><small class="mu">Preço com a sua margem</small><div class="big" id="o-tab"></div></div>
+        <div><small class="mu">Horas de fábrica</small><div class="big" id="o-h"></div></div>
+      </div>
+      <p id="o-leitura" style="margin-top:8px"></p>
+      <p class="nota">Comissão de 5% usada como exemplo. Fora do Simples, o imposto sobre a venda e os encargos da folha mudam: mexa nos dois e veja o preço antes e depois. Quantidades e preços dos materiais são ilustrativos. Na imersão, a ficha é feita com as medidas reais dos seus fornos.</p>
+    </div>
+  </div>
+  <h3 style="margin-top:14px">Três jeitos de olhar o preço. O bom preço usa os três.</h3>
+  <div class="grid g3">
+    <div class="card"><span class="mini">O piso</span><h3>Pelo custo</h3><p class="mu">Material, horas, parte dos gastos da fábrica, imposto e comissão. Abaixo disso, a venda dá prejuízo. É a conta acima.</p></div>
+    <div class="card"><span class="mini">O teto</span><h3>Pelo que o padeiro ganha</h3><p class="mu">Quanto ele economiza de luz e em quanto tempo o forno se paga. Se a economia é real, o forno pode custar mais que o do concorrente e ainda ser a melhor compra.</p></div>
+    <div class="card"><span class="mini">A referência</span><h3>Pelo mercado</h3><p class="mu">Quanto os concorrentes cobram por câmara. Serve para se posicionar, não para decidir sozinho.</p></div>
+  </div>
+  <p class="mu">Com isso, a plataforma guarda as regras que hoje ficam na cabeça: preço de cada opcional, limite de desconto por pessoa, diferença entre à vista e parcelado, e reajuste quando o inox sobe.</p>
+  <a class="seg" href="#caixa">Seguir: lucro não é caixa →</a>
+</section>
+
+<section id="caixa" data-n="5" class="aco">
+  <span class="kick">5 · Lucro não é caixa</span>
+  <h2>O forno dá lucro. E o dinheiro, quando chega?</h2>
+  <p class="mu">Fábrica compra o material antes, leva semanas para produzir e recebe depois. Dá para vender bem, ter lucro e faltar dinheiro no meio do mês. Ajuste os prazos e veja quanto a fábrica banca do próprio bolso. Usamos o forno que você montou e a quantidade do capítulo 2.</p>
+  <div class="ctl">
+    <label>Dias para pagar o fornecedor <b id="o-pp"></b><input id="i-pp" type="range" min="0" max="90" value="28"></label>
+    <label>Dias entre comprar o material e entregar o forno <b id="o-pe"></b><input id="i-pe" type="range" min="5" max="120" value="40"></label>
+    <label>Sinal recebido no pedido <b id="o-si"></b><input id="i-si" type="range" min="0" max="100" step="5" value="30"></label>
+    <label>Dias para receber o restante depois da entrega <b id="o-pr"></b><input id="i-pr" type="range" min="0" max="180" step="5" value="45"></label>
+  </div>
+  <div class="tot">
+    <div class="card"><small>Dias que a fábrica banca cada forno</small><div class="big" id="o-ciclo"></div></div>
+    <div class="card"><small>Dinheiro parado nesse intervalo</small><div class="big" id="o-preso"></div></div>
+    <div class="card"><small>Receber 15 dias antes libera</small><div class="big" id="o-lib"></div></div>
+  </div>
+  <div class="grid g3">
+    <div class="card"><h3>Todo dia</h3><p class="mu">Entradas e saídas reais, conferidas com o extrato do banco. O saldo do fim do mês esconde o dia em que faltou.</p></div>
+    <div class="card"><h3>Toda semana</h3><p class="mu">A previsão dos próximos 30, 60 e 180 dias, já contando os pedidos na fila, os sinais e as parcelas a receber.</p></div>
+    <div class="card"><h3>Todo mês</h3><p class="mu">O resultado fechado e os três prazos revistos: o de pagar, o de produzir e o de receber. Reserva recomendada para ciclo longo como o seu: seis meses de gastos.</p></div>
+  </div>
+  <p class="nota">A conta é uma simplificação para mostrar a ordem de grandeza. A previsão real usa cada pedido, cada compra e o extrato.</p>
+  <a class="seg" href="#incentivo">Seguir: comissão e rotina →</a>
+</section>
+
+<section id="incentivo" data-n="6">
+  <span class="kick">6 · Comissão e rotina</span>
+  <h2>Quem dá o desconto precisa sentir o desconto.</h2>
+  <p class="mu">Se a comissão é sobre o valor vendido, um desconto custa pouco para o vendedor e muito para a fábrica. Com o custo conhecido, dá para pagar sobre o que sobra. Mexa no desconto, usando o forno do capítulo 4.</p>
+  <div class="ctl">
+    <label>Desconto dado na negociação <b id="o-dc"></b><input id="i-dc" type="range" min="0" max="25" value="8"></label>
+    <label>Comissão sobre o valor vendido <b id="o-cf"></b><input id="i-cf" type="range" min="1" max="10" step="0.5" value="5"></label>
+  </div>
+  <div class="grid g2">
+    <div class="card" id="cm-a"></div>
+    <div class="card" id="cm-b"></div>
+  </div>
+  <p id="cm-l"></p>
+  <div class="grid g3">
+    <div class="card"><h3>Comissão que acompanha o prazo</h3><p class="mu">Venda à vista paga um pouco mais de comissão do que venda em muitas parcelas. O vendedor passa a ajudar o caixa.</p></div>
+    <div class="card"><h3>Cada área com o seu número</h3><p class="mu">Comercial, fábrica e entrega medem coisas diferentes, e uma não pode ganhar prejudicando a outra. Prazo prometido e prazo entregue ficam na mesma tela.</p></div>
+    <div class="card"><h3>Três olhares em todo número</h3><p class="mu">Quanto foi feito, com que qualidade e a que custo. Fornos entregues, fornos que voltaram do teste e horas gastas, lado a lado.</p></div>
+  </div>
+
+  <h3 style="margin-top:14px">Cinco coisas que sustentam a decisão. Como estão hoje?</h3>
+  <p class="mu">Clique para marcar. Não fica gravado em lugar nenhum; é só para você se ver.</p>
+  <div id="pil" class="grid"></div>
+  <p id="pil-l"></p>
+  <a class="seg" href="#plataforma">Seguir: a plataforma inteira →</a>
+</section>
+
+
+<section id="plataforma" data-n="7" class="aco">
+  <span class="kick">7 · A plataforma</span>
+  <h2>Cada aba é uma área. Todo mundo trabalha no mesmo lugar.</h2>
+  <p class="mu">O custo por forno é a primeira peça. As outras se encaixam nele. Clique em cada área para ver o que ela faz, o que ela alimenta e onde isso está hoje.</p>
+  <div class="tabs" id="deps"></div>
+  <div class="painel" id="dep"></div>
+  <a class="seg" href="#pedido">Seguir: o caminho de um pedido →</a>
+</section>
+
+<section id="pedido" data-n="8">
+  <span class="kick">8 · Do orçamento à padaria</span>
+  <h2>Um pedido, do estande até o pão saindo.</h2>
+  <p class="mu">Clique em cada momento. De um lado, o que acontece na fábrica. Do outro, o que a padaria está sentindo. Cliente não troca de fornecedor por preço; troca por atraso sem aviso e forno parado sem peça.</p>
+  <div class="linha" id="linha"></div>
+  <div class="card" id="passo"></div>
+  <a class="seg" href="#venda">Seguir: depois da venda →</a>
+</section>
+
+<section id="venda" data-n="9" class="aco">
+  <span class="kick">9 · Depois da venda</span>
+  <h2>A sua promessa, em número, na frente do padeiro.</h2>
+  <p class="mu">Uma calculadora para o vendedor usar no celular, na feira ou na visita. O padeiro diz quanto gasta e vê em quanto tempo o forno se paga. O percentual de economia é o que os seus testes mostrarem; aqui é exemplo.</p>
+  <div class="ctl">
+    <label>Conta de luz do forno atual, por mês <b id="o-luz"></b><input id="i-luz" type="range" min="500" max="12000" step="100" value="4200"></label>
+    <label>Economia do forno novo <b id="o-eco"></b><input id="i-eco" type="range" min="5" max="50" value="25"></label>
+  </div>
+  <div class="tot">
+    <div class="card"><small>Economia por mês</small><div class="big" id="o-ecom"></div></div>
+    <div class="card"><small>Economia em 5 anos</small><div class="big" id="o-eco5"></div></div>
+    <div class="card"><small>O forno que você montou no capítulo 4 se paga em</small><div class="big" id="o-pay"></div></div>
+  </div>
+  <div class="grid g3">
+    <div class="card"><h3>Etiqueta no forno</h3><p class="mu">Cada forno sai com um código. O padeiro aponta o celular e pede peça ou assistência. Você passa a ter a lista de todos os fornos instalados, com data e cidade.</p></div>
+    <div class="card"><h3>Peças e manutenção</h3><p class="mu">Resistência, pedra, painel: a plataforma sabe qual forno usa o quê e avisa quando chega a hora da revisão. Vira venda programada.</p></div>
+    <div class="card"><h3>O cliente que volta</h3><p class="mu">Quem comprou há três anos e abriu a segunda loja é a venda mais fácil que existe. A plataforma lembra a hora de ligar e mostra o histórico inteiro na tela.</p></div>
+  </div>
+  <a class="seg" href="#conexoes">Seguir: as conexões →</a>
+</section>
+
+<section id="conexoes" data-n="10">
+  <span class="kick">10 · Conexões</span>
+  <h2>O Conta Azul fica. A plataforma se liga a ele.</h2>
+  <p class="mu">Nota fiscal, contas a pagar e a receber continuam onde estão. O que falta é o que acontece dentro da fábrica, e isso entra por conexão, sem ninguém digitar duas vezes.</p>
+  <div class="grid g3" id="conx"></div>
+  <p class="nota">Lista para discutir. Cada conexão é confirmada na imersão, de acordo com o seu plano em cada serviço.</p>
+  <a class="seg" href="#entra">Seguir: como entra →</a>
+</section>
+
+<section id="entra" data-n="11">
+  <span class="kick">11 · Como entra</span>
+  <h2>Serviço e sistema, juntos. Em ondas.</h2>
+  <p class="mu">A oferta tem duas partes que andam juntas. Ela entra em ondas: cada uma funciona sozinha, tem um jeito simples de você conferir se deu certo, e a seguinte só começa se a anterior entregou.</p>
+  <div class="oferta">
+    <div class="card"><span class="mini">O serviço</span><h3>Consultoria ao lado da fábrica</h3><ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px" class="mu"><li>Imersão com você, a equipe e o seu contador</li><li>Montagem das fichas de cada forno e de cada máquina</li><li>Desenho das regras de preço, desconto e comissão</li><li>Rotina de caixa e reunião semanal dos números</li><li>Treinamento de quem vai usar, na fábrica e no escritório</li><li>Acompanhamento mensal, com leitura dos resultados</li></ul></div>
+    <div class="mais">+</div>
+    <div class="card"><span class="mini">O sistema</span><h3>A plataforma, com a marca da Gabi</h3><ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px" class="mu"><li>Feita sob medida para a sua fábrica, não um pacote pronto</li><li>Ligada ao Conta Azul, ao banco e ao WhatsApp</li><li>No computador do escritório e no celular da fábrica</li><li>Cada pessoa vê só o que precisa</li><li>Ajustada sempre que a lei, o produto ou o tamanho mudar</li><li>Manutenção e suporte por nossa conta</li></ul></div>
+  </div>
+  <p class="mu">Um não funciona sem o outro. Sistema sem método vira mais uma tela que ninguém abre; método sem sistema volta para a planilha.</p>
+  <div class="ondas" id="ondas"></div>
+  <div class="grid g3">
+    <div class="card"><h3>O que é novo para nós</h3><p class="mu">É a nossa primeira fábrica de fornos. Por isso a ficha de cada produto é feita ao lado de quem monta, e começamos por três produtos antes de abrir para a linha toda.</p></div>
+    <div class="card"><h3>Os dados são seus</h3><p class="mu">Tudo o que entrar na plataforma é da Gabi Equipamentos e sai quando você quiser, em planilha. Cada pessoa vê só o que precisa.</p></div>
+    <div class="card"><h3>O que precisamos de você</h3><p class="mu">Uma hora por semana na imersão. Acesso de leitura ao Conta Azul. O seu contador na primeira conversa. Uma pessoa da fábrica e uma do escritório para montar as fichas conosco.</p></div>
+  </div>
+</section>
+
+<section id="fim">
+  <span class="kick">O primeiro número</span>
+  <h2 id="fim-h"></h2>
+  <p class="lead">Faz sentido para você? Se fizer, o próximo passo é uma conversa para alinharmos o escopo da imersão.</p>
+  <div class="btns"><a class="btn" href="https://wa.me/message/54OL2YNNO4DHG1">Quero conversar · WhatsApp</a></div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><span class="mini">Quem propõe</span><h3>Melazzo Consultoria Empresarial Ltda</h3><p class="mu">CNPJ 57.460.598/0001-19 · Uberlândia/MG<br>Vinícius Melazzo<br>vinicius@melazzo.co · contato@melazzo.co<br>(34) 9 9228-2778 · WhatsApp<br><a href="https://melazzo.co">melazzo.co</a> · <a href="https://melazzo.co/cartao">melazzo.co/cartao</a></p></div>
+    <div class="card"><span class="mini">Autoria e uso deste material</span><p class="mu">Esta proposta, o conceito da plataforma, as telas, os textos, as calculadoras e o plano de implantação são de autoria da Melazzo Consultoria Empresarial Ltda. O material é apresentado à Gabi Equipamentos para avaliação e não deve ser repassado a terceiros sem autorização. Clientes, pessoas e números das telas são exemplo.</p></div>
+  </div>
+</section>
+
+<footer class="rod"><b>Melazzo Consultoria</b><span>Empresarial Ltda · CNPJ 57.460.598/0001-19</span><span>· melazzo.co</span></footer>
+
+<script>
+const $=i=>document.getElementById(i);
+const R=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+const Rk=v=>v>=1e6?'R$ '+(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:2})+' mi':'R$ '+Math.round(v/1000).toLocaleString('pt-BR')+' mil';
+const S={};
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tw(id,v,f){const e=$(id),a=e._v??v;e._v=v;if(RM||a===v||!isFinite(a)){e.textContent=f(v);return}cancelAnimationFrame(e._r);const t0=performance.now();(function st(t){const k=Math.min(1,(t-t0)/450),q=1-Math.pow(1-k,3);e.textContent=f(a+(v-a)*q);if(k<1)e._r=requestAnimationFrame(st)})(t0)}
+const fd=e=>{e.classList.remove('fd');void e.offsetWidth;e.classList.add('fd')};
+
+
+function conta(){
+  const q=+$('i-qtd').value,pm=+$('i-pm').value,e=+$('i-err').value;
+  const fat=q*12*pm,perda=fat*e/100;
+  S.perda=perda;
+  $('o-qtd').textContent=q;$('o-pm').textContent=R(pm);$('o-err').textContent=e+'%';
+  tw('o-fat',fat,Rk);tw('o-perda',perda,Rk);
+  $('o-gratis').textContent=(perda/pm).toLocaleString('pt-BR',{maximumFractionDigits:1})+' fornos';
+  $('r-perda').textContent=Rk(perda);
+  fim();if(S.tot)caixa();
+}
+
+function custo(){
+  const c=+$('i-cam').value,a=+$('i-ass').value,px=+$('i-inox').value,mg=+$('i-mg').value,hoje=+$('i-hoje').value,imp=+$('i-imp').value/100,enc=+$('i-enc').value/100,T=imp+.05;S.imp=imp;
+  const h=c*(14+2.2*a)+10;
+  const itens=[
+    ['Inox e estrutura',c*(22+6.5*a)*px+c*(30+5*a)*9],
+    ['Lastro em pedra-sabão',c*a*0.406*520],
+    ['Resistências e painel',c*a*2*85+c*1150],
+    ['Vapor',c*780],
+    ['Isolamento, rodízios e miúdos',c*(260+40*a)+420],
+    ['Mão de obra das 5 etapas',h*38*(1+enc)],
+    ['Custos da fábrica divididos por hora',h*22]
+  ];
+  const tot=itens.reduce((s,i)=>s+i[1],0),mx=Math.max(...itens.map(i=>i[1]));
+  const min=tot/(1-T),tab=tot/Math.max(.05,1-T-mg/100);
+  S.tab=tab;S.tot=tot;
+  $('o-cam').textContent=c;$('o-ass').textContent=a;$('o-inox').textContent=R(px);$('o-mg').textContent=mg+'%';$('o-imp').textContent=(imp*100).toLocaleString('pt-BR')+'%';$('o-enc').textContent='+'+Math.round(enc*100)+'%';$('o-hoje').textContent=R(hoje);
+  $('barras').innerHTML='<span class="mini">Para onde vai o custo deste forno</span>'+itens.map(i=>`<div class="bar"><span>${i[0]}</span><i style="width:${Math.max(4,i[1]/mx*100)}%"></i><span>${R(i[1])}</span></div>`).join('');
+  tw('o-custo',tot,R);tw('o-min',min,R);tw('o-tab',tab,R);$('o-h').textContent=Math.round(h)+' h';
+  const real=(hoje*(1-T)-tot)/hoje*100;
+  let t,cl;
+  if(hoje<min){t=`A ${R(hoje)}, este forno sai <b>abaixo do custo</b>: faltam ${R(min-hoje)} só para empatar.`;cl='al'}
+  else if(real<mg){t=`A ${R(hoje)}, a margem real é de <b>${real.toFixed(1).replace('.',',')}%</b>, e não os ${mg}% que você quer. Faltam ${R(tab-hoje)} no preço.`;cl='br'}
+  else{t=`A ${R(hoje)}, a margem real é de <b>${real.toFixed(1).replace('.',',')}%</b>. Dá para dar até ${R(hoje-tab)} de desconto e ainda ficar nos ${mg}%.`;cl='ok'}
+  $('o-leitura').innerHTML=`<span class="pill ${cl}">${cl=='al'?'prejuízo':cl=='br'?'margem menor que a desejada':'dentro da margem'}</span><br>${t}`;
+  $('r-conf').textContent=60;
+  venda();caixa();comis();
+}
+
+function venda(){
+  const l=+$('i-luz').value,e=+$('i-eco').value,m=l*e/100;
+  $('o-luz').textContent=R(l);$('o-eco').textContent=e+'%';
+  tw('o-ecom',m,R);tw('o-eco5',m*60,Rk);
+  const p=S.tab/m;
+  $('o-pay').textContent=p>240?'mais de 20 anos':p>=24?(p/12).toLocaleString('pt-BR',{maximumFractionDigits:1})+' anos':Math.round(p)+' meses';
+}
+
+
+function caixa(){
+  const pp=+$('i-pp').value,pe=+$('i-pe').value,si=+$('i-si').value/100,pr=+$('i-pr').value,q=+$('i-qtd').value;
+  $('o-pp').textContent=pp+' dias';$('o-pe').textContent=pe+' dias';$('o-si').textContent=Math.round(si*100)+'%';$('o-pr').textContent=pr+' dias';
+  const ciclo=pe+pr-pp;
+  const preso=Math.max(0,q*(S.tot*Math.max(0,pe-pp)/30+S.tab*(1-si)*pr/30-S.tab*si*pe/30));
+  $('o-ciclo').textContent=ciclo+' dias';tw('o-preso',preso,Rk);
+  $('o-lib').textContent=Rk(q*S.tab*(1-si)*Math.min(15,pr)/30);
+}
+function comis(){
+  const d=+$('i-dc').value/100,cf=+$('i-cf').value/100,imp=S.imp;
+  $('o-dc').textContent=Math.round(d*100)+'%';$('o-cf').textContent=(cf*100).toLocaleString('pt-BR')+'%';
+  const p0=S.tab,p1=p0*(1-d);
+  const sob=p=>p*(1-imp)-S.tot;
+  const m0=sob(p0),m1=sob(p1);
+  const cm=cf*p0/m0; // parte do que sobra que equivale à comissão de hoje, na venda sem desconto
+  const L=(a,b)=>`<span>${a}</span><span>${b}</span>`;
+  $('cm-a').innerHTML=`<span class="mini">Comissão sobre o valor vendido</span><div class="linhas">${L('Sem desconto',R(cf*p0))}${L('Com desconto',R(cf*p1))}</div><p class="mu">O vendedor perde <b>${R(cf*(p0-p1))}</b>.</p>`;
+  $('cm-b').innerHTML=`<span class="mini">Comissão sobre o que sobra</span><div class="linhas">${L('Sem desconto',R(cm*m0))}${L('Com desconto',R(Math.max(0,cm*m1)))}</div><p class="mu">O vendedor perde <b>${R(cm*m0-Math.max(0,cm*m1))}</b>.</p>`;
+  $('cm-l').innerHTML=`Com ${Math.round(d*100)}% de desconto, o preço cai de ${R(p0)} para ${R(p1)}, e o que sobra para a fábrica cai de ${R(m0)} para <b>${R(m1)}</b>: uma queda de <b>${m0>0?Math.round((1-m1/m0)*100):0}%</b>. Na comissão sobre o valor vendido, o vendedor sente só ${Math.round(d*100)}%.`;
+}
+const PIL=['Resultado do mês fechado, todo mês','Caixa previsto para 30, 60 e 180 dias','Reunião semanal para olhar os números','Margem de cada produto acompanhada','Preço de tabela revisto quando o custo muda'],PO=['Tenho e uso','Tenho, mas uso pouco','Não tenho'],PS=[];
+function pil(i,j){PS[i]=j;
+  $('pil').innerHTML=PIL.map((t,a)=>`<div class="pil"><span>${t}</span><div>${PO.map((o,b)=>`<button type="button" class="${PS[a]===b?'on':''}" onclick="pil(${a},${b})">${o}</button>`).join('')}</div></div>`).join('');
+  const n=PS.filter(x=>x!==undefined).length,ok=PS.filter(x=>x===0).length;
+  $('pil-l').innerHTML=n<5?'<span class="mu">Marque as cinco para ver a leitura.</span>':`<span class="pill ${ok>=4?'ok':ok>=2?'br':'al'}">${ok} de 5 em uso</span><br>${ok==5?'Base pronta. A plataforma entra para ganhar tempo, não para arrumar a casa.':'O que falta é exatamente o que a plataforma passa a entregar sozinha: '+PIL.filter((t,a)=>PS[a]!==0).map(t=>t.toLowerCase()).join('; ')+'.'}`;
+}
+
+function fim(){ $('fim-h').innerHTML=`${Rk(S.perda||0)} por ano é o tamanho da dúvida.<br>O custo por forno responde em semanas.`; }
+
+const DEPS=[
+ ['Direção','O painel da dona: margem por produto, pedidos na fábrica, caixa das próximas semanas e o que está atrasado.',['Margem real de cada forno vendido no mês','Pedidos na fila e data prevista','Caixa previsto para 30, 60 e 180 dias','Cada número em três olhares: quanto, com que qualidade, a que custo'],'Recebe de todas as outras áreas','Na sua cabeça e em consultas soltas ao Conta Azul'],
+ ['Comercial','Cada contato entra com a origem: feira, Instagram, site ou indicação. O vendedor monta o orçamento e vê a margem antes de enviar.',['Contatos por origem e por vendedor','Orçamento montado por câmaras e assadeiras','Limite de desconto por pessoa','Aviso de orçamento parado'],'Alimenta Produção (pedido) e Marketing (qual origem fecha)','WhatsApp, direct e formulário do site'],
+ ['Produto e custo','A ficha de cada forno e de cada máquina. É o capítulo 4.',['Lista de materiais por tamanho','Custo atualizado pela última compra','Preço mínimo e preço de tabela','Histórico: quanto custava há 6 meses'],'Alimenta Comercial (preço) e Compras (o que falta)','Não existe em um lugar só'],
+ ['Compras e estoque','O que precisa comprar para os pedidos fechados, e o que tem na prateleira.',['Necessidade de material por pedido','Estoque mínimo de inox, pedra e resistência','Comparação de preço entre fornecedores','Aviso de material que subiu'],'Recebe de Produção; alimenta Produto e custo','Conta Azul (compras) e conferência no olho'],
+ ['Produção','A fila da fábrica. Cada pedido passa por corte, solda, montagem, lastro e painel, com hora marcada no celular.',['Fila por etapa','Horas reais contra horas previstas','Quem está em quê','Data de entrega calculada pela fila'],'Alimenta Produto e custo (horas) e Entrega','Quadro, papel e conversa'],
+ ['Entrega e instalação','Teste de qualidade, embalagem, frete e instalação na padaria.',['Lista de conferência do teste, com foto','Frete e data combinada','Instalação e treinamento registrados','Termo de entrega assinado no celular'],'Alimenta Pós-venda (forno instalado)','WhatsApp e agenda'],
+ ['Pós-venda','Todo forno entregue vira um registro: onde está, de quando é, o que já trocou.',['Fornos instalados por cidade','Garantia e chamados','Peças que cada forno usa','Revisão programada'],'Alimenta Comercial (cliente para nova venda) e Produto (defeito recorrente)','Memória da equipe'],
+ ['Financeiro','O Conta Azul continua. A plataforma lê o que está lá e junta com os pedidos.',['Sinal e parcelas de cada pedido','Caixa previsto com os pedidos na fila','Margem por pedido depois de entregue','Extrato do banco conferido com o lançado','Dados prontos para o contador: compras, estoque e produção do mês'],'Recebe de Comercial e Produção; alimenta Direção','Conta Azul'],
+ ['Marketing e feiras','Quanto cada feira e cada tipo de publicação trouxe de contato, orçamento e pedido.',['Custo e retorno por feira','Contato captado no estande pelo celular','Depoimentos e vídeos de fábrica, que são os que mais rendem no seu perfil','Pauta a partir das dúvidas que chegam'],'Recebe de Comercial','Instagram e memória'],
+ ['Equipe','Quem faz o quê, treinamento por etapa e as rotinas da semana.',['Passo a passo de cada etapa, com foto','Quem está treinado em quê','Reunião semanal com os números da semana','Parte variável do salário ligada a número que a pessoa controla'],'Recebe de Produção','Conversa']
+];
+function dep(i){
+  [...$('deps').children].forEach((b,j)=>b.classList.toggle('on',i==j));
+  const d=DEPS[i];
+  $('dep').innerHTML=`<div class="card"><h3>${d[0]}</h3><p class="mu">${d[1]}</p><ul>${d[2].map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="card"><span class="mini">O que alimenta</span><p>${d[3]}</p><span class="mini" style="margin-top:8px">Onde isso está hoje</span><p class="mu">${d[4]}</p></div>`;
+  fd($('dep'));
+}
+$('deps').innerHTML=DEPS.map((d,i)=>`<button type="button" onclick="dep(${i})">${d[0]}</button>`).join('');
+
+const PED=[
+ ['Feira','Dia 0','No estande, o vendedor registra a Padaria Exemplo pelo celular: nome, cidade, o que produz, quanto espaço tem. O contato já entra marcado com o nome da feira.','Comercial','Quer saber se o forno resolve a conta de luz. Sai do estande com um número, não só com um folheto.'],
+ ['Orçamento','Dia 2','Forno de 3 câmaras e 4 assadeiras. O orçamento sai com o custo do dia e mostra a margem. O desconto pedido cabe? A tela responde.','Comercial · Produto e custo','Recebeu três orçamentos. O seu chega em dois dias e mostra em quanto tempo o forno se paga.'],
+ ['Pedido','Dia 9','Sinal recebido. O pedido entra na fila da fábrica e a data de entrega é calculada pelo que já está na frente.','Financeiro · Produção','Tem medo de errar o tamanho. Recebe por escrito o que foi combinado e a lista do que preparar na loja.'],
+ ['Material','Dia 10','A plataforma compara a ficha do forno com o estoque e lista o que falta comprar. A compra lançada no Conta Azul atualiza o custo.','Compras e estoque','Não vê esta etapa. Só percebe quando falta material e o prazo atrasa.'],
+ ['Fábrica','Dia 14','Corte, solda, montagem, lastro e painel. Cada pessoa marca o início e o fim da sua etapa. As horas reais ficam no pedido.','Produção','É a espera. Um aviso a cada etapa concluída evita a ligação de todo dia.'],
+ ['Teste','Dia 26','Forno ligado, temperatura e vapor conferidos, fotos anexadas. Só segue para a entrega com a lista completa.','Entrega e instalação','Recebe a foto do forno ligado antes de ele sair da fábrica.'],
+ ['Entrega','Dia 30','Frete, instalação e treinamento do padeiro. O forno recebe a etiqueta com o código e passa a existir na lista de instalados.','Entrega · Pós-venda','O dia mais importante: a primeira fornada. Elétrica pronta, treinamento feito, contato de quem chamar.'],
+ ['Depois','Mês 12','A plataforma avisa da revisão e sugere as peças. Você vê quanto este pedido deixou de margem de verdade, e a feira ganha um pedido na conta dela.','Pós-venda · Direção','Forno parado é prejuízo. Pede a peça pelo celular e lembra de você quando abrir a segunda loja.']
+];
+function passo(i){
+  [...$('linha').children].forEach((b,j)=>{b.classList.toggle('on',i==j);b.classList.toggle('feito',j<i)});
+  const p=PED[i];
+  $('passo').innerHTML=`<span class="mini">${p[1]} · ${p[3]}</span><h3>${p[0]}</h3><span class="mini">Na fábrica</span><p>${p[2]}</p><span class="mini" style="margin-top:6px">Na padaria</span><p class="mu">${p[4]}</p><div class="btns">${i<PED.length-1?`<button class="btn g" type="button" onclick="passo(${i+1})">Próximo momento →</button>`:''}</div>`;
+  fd($('passo'));
+}
+$('linha').innerHTML=PED.map((p,i)=>`<button type="button" onclick="passo(${i})"><small>${p[1]}</small><b>${p[0]}</b></button>`).join('');
+
+const CX=[
+ ['Conta Azul','Compras, vendas, notas e contas. A plataforma lê e não substitui.','br','entra na implantação'],
+ ['WhatsApp','Contato de feira, orçamento enviado e aviso de entrega saem e ficam registrados.','ok','já roda em outros projetos'],
+ ['Banco','Extrato conferido todo dia com o que foi lançado.','ok','já roda em outros projetos'],
+ ['Formulário do site','O contato do site entra direto no Comercial, com a origem marcada.','br','entra na implantação'],
+ ['Instagram','Números das publicações ao lado dos contatos que elas trouxeram.','ok','já roda em outros projetos'],
+ ['Assinatura no celular','Pedido e termo de entrega assinados sem papel.','br','entra na implantação'],
+ ['Etiqueta do forno','Código em cada forno, lido pelo celular do padeiro.','br','entra na implantação'],
+ ['Transportadora','Rastreio do frete dentro do pedido.','al','depende de terceiro']
+];
+$('conx').innerHTML=CX.map(c=>`<div class="card"><h3>${c[0]}</h3><p class="mu">${c[1]}</p><span class="pill ${c[2]}" style="align-self:flex-start">${c[3]}</span></div>`).join('');
+
+const ON=[
+ ['0','3 semanas','Imersão. Sentamos com você, com a fábrica e com o seu contador. Contagem do estoque, revisão do cadastro dos produtos e a ficha dos três que mais vendem.','Você entra no novo regime com a base certa e vê, pela primeira vez, o custo desses três.','Estoque contado e as três fichas conferidas por quem monta.'],
+ ['1','4 a 6 semanas','Custo real por forno. Fichas de toda a linha, ligação com o Conta Azul, marcação de horas e tela de preço.','Preço mínimo e margem de cada produto.','Três pedidos reais fechados com o custo batendo.'],
+ ['2','4 semanas','Comercial e orçamento. Contatos com origem, orçamento montado com margem à vista.','Desconto com limite e origem de cada pedido.','Todo orçamento do mês saiu pela plataforma.'],
+ ['3','6 semanas','Produção, compras e estoque. Fila da fábrica, necessidade de material, prazo calculado.','Data de entrega confiável e menos compra de última hora.','Prazo prometido contra prazo entregue.'],
+ ['4','4 semanas','Entrega e pós-venda. Teste com lista, etiqueta no forno, peças e revisão.','Lista de fornos instalados e venda de peças organizada.','Todo forno do mês saiu com etiqueta.'],
+ ['5','contínuo','Direção, feiras e equipe. Painel da dona, resultado por feira, rotinas da semana.','Decisão com número, inclusive sobre qual feira repetir.','Reunião semanal feita com o painel.']
+];
+$('ondas').innerHTML=ON.map(o=>`<div class="onda"><div class="n">Onda ${o[0]}<small>${o[1]}</small></div><div><span class="mini">Entrega</span><p>${o[2]}</p></div><div><span class="mini">Ganho</span><p>${o[3]}</p></div><div><span class="mini">Como você confere</span><p class="mu">${o[4]}</p></div></div>`).join('');
+
+['i-qtd','i-pm','i-err'].forEach(i=>$(i).addEventListener('input',conta));
+['i-cam','i-ass','i-inox','i-mg','i-hoje','i-imp','i-enc'].forEach(i=>$(i).addEventListener('input',custo));
+['i-luz','i-eco'].forEach(i=>$(i).addEventListener('input',venda));
+['i-pp','i-pe','i-si','i-pr'].forEach(i=>$(i).addEventListener('input',caixa));
+['i-dc','i-cf'].forEach(i=>$(i).addEventListener('input',comis));
+conta();custo();pil();dep(2);passo(0);
+
+const links=[...$('nav').children];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(x=>io.observe(x));
+
+// movimento: entrada ao rolar, barra de leitura e brasa que segue o cursor
+document.querySelectorAll('section:not(#inicio)>*').forEach(e=>{
+  if(e.matches('.grid,.passos,.tot,.ondas,.oferta')){[...e.children].forEach((c,i)=>{c.classList.add('rv');c.style.setProperty('--d',Math.min(i,7)*70+'ms')})}
+  else e.classList.add('rv')});
+if('IntersectionObserver' in window){
+  const ro=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const t=x.target;t.classList.add('in');ro.unobserve(t);setTimeout(()=>t.classList.remove('rv','in'),1800)}}),{rootMargin:'0px 0px -6% 0px',threshold:.05});
+  document.querySelectorAll('.rv').forEach(e=>ro.observe(e));
+  const so=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('vis')),{threshold:.08});
+  document.querySelectorAll('section[data-n]').forEach(e=>so.observe(e));
+}else document.querySelectorAll('.rv,section[data-n]').forEach(e=>e.classList.add('in','vis'));
+setTimeout(()=>document.querySelectorAll('.rv:not(.in)').forEach(e=>{const r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('in')}),1200);
+let tk=0;addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;const h=document.documentElement;$('prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'})},{passive:true});
+const hero=$('inicio');hero.addEventListener('pointermove',e=>{if(e.pointerType!='mouse')return;const r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
